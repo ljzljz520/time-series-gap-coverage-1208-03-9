@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>时序缺测区间分析</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>时序缺测区间分析</h1>
+    <span id="consistency" class="badge neutral">两入口尚未对比</span>
+  </header>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>日总览（入口一：整日拖拽选取）</h2>
+      <span id="view-state" class="hint"></span>
+    </div>
+    <div class="canvas-wrap overview-wrap">
+      <canvas id="overview-canvas"></canvas>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>波形视图（入口二：放大后拖拽选取）</h2>
+      <div class="controls">
+        <button id="btn-zoom">放大到选区</button>
+        <button id="btn-back">回退</button>
+        <button id="btn-reset">重置</button>
+      </div>
+    </div>
+    <div class="canvas-wrap main-wrap">
+      <canvas id="main-canvas"></canvas>
+    </div>
+    <div id="presets" class="presets"></div>
+  </section>
+
+  <section class="card">
+    <h2>分析结果</h2>
+    <div id="panel">
+      <p class="hint">在上方任意图表中拖拽选取时段，查看覆盖率、有效时长与缺口边界。</p>
+    </div>
+  </section>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

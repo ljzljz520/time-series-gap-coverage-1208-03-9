@@ -1,0 +1,16 @@
+{
+  "name": "gap-interval-analysis",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Time-series missing-interval analysis page with shared query engine",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test \"test/**/*.test.js\"",
+    "bench": "node --expose-gc bench/query-bench.js",
+    "bench:mem": "node --expose-gc bench/memory-test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "test-tool",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "e2e": "LD_LIBRARY_PATH=/workspace/test-tool/sysroot/usr/lib/aarch64-linux-gnu:/workspace/test-tool/sysroot/lib/aarch64-linux-gnu node e2e/browser-e2e.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright-core": "^1.49.1"
+  },
+  "type": "module"
+}
